@@ -1,0 +1,15 @@
+
+@*After Personal Info and before Email and phone must be unique*@
+        <div class="form-section">
+            <h2 class="form-section-title">Profile photo</h2>
+            <p class="form-section-hint">JPG or PNG, up to 5 MB.</p>
+            <label class="photo-drop">
+                <span class="avatar" id="photo-preview"><i class="bi bi-camera"></i></span>
+                <span>
+                    <strong>Choose a photo</strong>
+                    <small>Click to browse your files</small>
+                </span>
+                <input asp-for="PhotoFile" type="file" accept=".jpg,.jpeg,.png" data-photo-input="#photo-preview" />
+            </label>
+            <span asp-validation-for="PhotoFile" class="field-error"></span>
+        </div>
